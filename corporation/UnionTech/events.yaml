@@ -1551,3 +1551,7 @@ events:
   actor_id: 151860361
   actor_handle: TudouXiang
   created_at: 2026-12-17 08:18:51+00:00
+- type: join
+  actor_id: 139025377
+  actor_handle: xyhez
+  created_at: 2026-12-17 08:27:38+00:00
