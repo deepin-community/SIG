@@ -1,41 +1,31 @@
-<!--
-
-Please change the content to fit the actual usage of the SIG, and remove this comment when finished.
-
-Please notice:
-
-The following five sections title must not be removed. You can add extra sections if needed, but do not remove the existing ones.
-
--->
 # Deepin en Español SIG
 
 ## SIG Description
 
-International deepin community in Spanish propose deepin improvements and deepin Store development
+The international Spanish-speaking deepin community. We propose improvements to deepin, translate and spread it among Spanish speakers, and develop the Deepines app store.
 
 ## Goal
 
-Expand the ecology of the new root community and provide more common apps and gadgets in the form of an app store to provide a better experience for users
+Grow the deepin ecosystem in the Spanish-speaking community and offer more common apps and tools through an app store, for a better user experience.
 
-Activities: Development, maintenance and communication via telegram groups, online communities, etc.
-**SIG was created to facilitate the adaptation and development of the deepines store for deepin 23**.
+Activities: development, maintenance and outreach through Telegram groups, online communities and social networks.
+
+**The SIG was originally created to adapt and develop the Deepines store for deepin 23.**
 
 ## Charter
 
-The Deepin en Español community strives to collect the software packages we all need, gather and create quality widgets, take the initiative to adapt them to applications using our app store to bring them together for everyone to access.
+The Deepin en Español community gathers the software packages users need, collects and creates quality tools, and adapts them so they can be installed from our app store, available to everyone.
 
-What it takes to build an ecosystem is not one party working alone, but everyone acting to contribute to the software ecosystem. We have created an app store to help users get Linux apps easily.
+An ecosystem is not built by one party alone: everyone contributes to it. We created an app store to help users get Linux apps easily.
 
-Considering the review environment of community volunteers ready to collaborate, currently our store only works for Debian packages, but in the future we plan to adapt it for linglong packages.
+Since the review work is done by community volunteers, the store currently supports Debian packages only; we plan to support Linglong packages in the future.
 
 ## Discussion channels
 
-- [Telegram Group](https://t.me/deepinenespanol)
+- [Telegram group](https://t.me/deepinenespanol)
 
 ## Related Links
 
-- [GitHub](https://github.com/deepin-espanol)
-- [Twitter](https://twitter.com/DeepinEspanol)
-- [Instagram](https://www.instagram.com/deepin.en.espanol)
-- [Facebook](https://www.facebook.com/linuxdeepinenespanol)
-- [Web Page](https://deepinenespañol.org/)
+- [SIG repository on GitHub](https://github.com/deepin-community/sig-deepin-in-spanish)
+- [Deepin en Español on GitHub](https://github.com/deepin-espanol)
+- [Twitter / X](https://twitter.com/DeepinEspanol)
