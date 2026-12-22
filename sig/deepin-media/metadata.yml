@@ -1,0 +1,61 @@
+---
+name: deepin-media
+blog:
+rss:
+proposal:
+  issue: 18
+  by:
+    handle: lzwind
+    id: 100665065
+date-created: '2022/08/17'
+date-archived: '-'
+team: deepin-media
+repos:
+  maintained:
+    - sig-deepin-media
+  package:
+    - ffmpeg
+    - ffmpegthumbnailer
+    - ncnn
+    - opencv-mobile
+    - phonon-backend-vlc
+    - vlc
+    - libva
+    - libva-utils
+    - intel-media-driver
+    - intel-vaapi-driver
+    - intel-gmmlib
+    - libvdpau
+    - mpg123
+    - mpv
+    - nv-codec-headers
+    - mpeg2dec
+    - gst-rtsp-server
+    - gstreamer-vaapi
+    - gst-omx
+    - gst-libav1.0
+    - gst-plugins-ugly1.0
+    - gst-plugins-bad1.0
+    - gst-plugins-good1.0
+    - gst-plugins-base1.0
+    - gstreamer1.0
+    - openjpeg2
+    - freeimage
+    - libsdl2
+    - davs2
+    - xavs2
+    - aom
+    - a52dec
+    - audacity
+    - svt-av1
+    - qtmpris
+    - smplayer
+    - guvcview
+    - hwinfo
+    - x264
+    - x265
+members:
+  - handle: wyu71
+    id: 97944796
+  - handle: lzwind
+    id: 100665065

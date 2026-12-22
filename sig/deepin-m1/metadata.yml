@@ -1,0 +1,19 @@
+---
+name: deepin M1 适配小组
+blog: https://deepin-community.github.io/sig-deepin-m1/
+rss: https://deepin-community.github.io/sig-deepin-m1/atom.xml
+proposal:
+  by:
+    handle: justforlxz
+    id: 12298476
+date-created: '2022/08/02'
+date-archived: '-'
+team: sig-deepin-m1
+repos:
+  maintained:
+  package:
+members:
+  - handle: justforlxz
+    id: 12298476
+  - handle: deepin-community-bot
+    id: 111260340

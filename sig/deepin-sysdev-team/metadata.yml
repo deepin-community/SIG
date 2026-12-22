@@ -1,0 +1,31 @@
+---
+name: deepin-sysdev-team
+blog:
+rss:
+matrix: '#deepin-sig-sysdev-team:matrix.org'
+proposal:
+  by:
+    handle: venchh
+    id: 88131797
+date-created: '2022/08/17'
+date-archived: '-'
+team: deepin-sysdev-team
+repos:
+  maintained:
+    - sig-deepin-sysdev-team
+  package:
+members:
+  - handle: Zeno-sole
+    id: 43427321
+  - handle: tsic404
+    id: 48748112
+  - handle: venchh
+    id: 88131797
+  - handle: goldendeng
+    id: 17328702
+  - handle: UTsweetyfish
+    id: 124018391
+  - handle: Rabenda
+    id: 13116853
+  - handle: YukariChiba
+    id: 12855915

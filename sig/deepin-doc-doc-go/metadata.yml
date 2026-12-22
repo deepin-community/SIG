@@ -1,0 +1,26 @@
+---
+name: deepin 文档小组
+blog: https://deepin-community.github.io/sig-deepin-doc-doc-go/
+rss: https://deepin-community.github.io/sig-deepin-doc-doc-go/atom.xml
+matrix: '#deepin_doc_doc_go:deepin.org'
+proposal:
+  by:
+    handle: xzl01
+    id: 31403725
+date-created: '2022/12/7'
+date-archived: '-'
+team: sig-deepin-doc-doc-go
+repos:
+  maintained:
+    - sig-deepin-doc-doc-go
+    - .guide.deepin.org
+  package:
+members:
+  - handle: xzl01
+    id: 31403725
+  - handle: asterwyx
+    id: 46272753
+  - handle: chenchongbiao
+    id: 52627687
+  - handle: pzm9012
+    id: 73187647

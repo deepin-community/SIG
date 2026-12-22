@@ -1,0 +1,23 @@
+---
+name: deepin-pkg
+blog:
+rss:
+matrix: '#deepin-pkg:deepin.org'
+proposal:
+  by:
+    handle: jinqingchen-deepin
+    id: 84484300
+date-created: '2022/08/17'
+date-archived: '-'
+team: deepin-pkg
+repos:
+  maintained:
+    - sig-deepin-pkg
+  package:
+members:
+  - handle: renyehui
+    id: 84442758
+  - handle: jinqingchen-deepin
+    id: 84484300
+  - handle: lzyprime
+    id: 30247773
